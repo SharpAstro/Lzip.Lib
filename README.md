@@ -11,12 +11,12 @@ files that are decoded in parallel. Output is read by the reference `lzip` binar
 ## Install
 
 ```
-dotnet add package SharpAstro.Lzip.Lib
+dotnet add package SharpAstro.Lzip
 ```
 
-From `2.0` the package is `SharpAstro.Lzip.Lib`. Versions up to `1.1` were published as `Lzip.Lib`,
-which is deprecated; the code and the `SharpAstro.Lzip` namespace are the same, so moving is a change
-of package reference only.
+From `2.0` the package is `SharpAstro.Lzip`, named as its namespace. Versions up to `1.1` were
+published as `Lzip.Lib`, which is deprecated; the code and the namespace are the same, so moving is a
+change of package reference only.
 
 ## Usage
 
