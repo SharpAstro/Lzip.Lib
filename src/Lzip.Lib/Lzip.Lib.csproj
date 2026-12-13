@@ -13,7 +13,10 @@
          $(VERSION_PREFIX)$(VERSION_REV)+$(VERSION_HASH), whose prefix is read back from that same
          property. Bump it THERE; do not restate it here. -->
     <AssemblyVersion>$(VersionMajorMinor).0.0</AssemblyVersion>
-    <PackageId>Lzip.Lib</PackageId>
+    <!-- The package id carries the org prefix (SharpAstro/.github#20); the assembly, the csproj and
+         the namespace keep their names. Up to 1.1 this package was published as Lzip.Lib, which is
+         deprecated on nuget.org in favour of this id; the move is why 2.0 is a major release. -->
+    <PackageId>SharpAstro.Lzip.Lib</PackageId>
     <Description>Pure-managed lzip (LZMA1) codec: a fast, AOT/trim-friendly compressor and decompressor for the lzip container format, including multi-member files with parallel decode and -b-style member splitting. Output is read by the reference lzip binary. No external lzip binary required.</Description>
     <PackageTags>lzip;lzma;lzma1;compression;decompression;codec;aot</PackageTags>
     <Authors>Sebastian Godelet</Authors>
